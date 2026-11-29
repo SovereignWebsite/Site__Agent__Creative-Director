@@ -14,9 +14,9 @@ cl-1.creative-director, account A. Newest first, UTC.
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
 
 ## Log
-- 29 Nov 23:58: creative direction v0.2: mark at the bottom right (Dinis's word, which v0.1 missed), amber as the one headline accent, AI label in the first 3 s (from cl-1.art-director's reading). Film notes 8 and 9 corrected the same way. Seat guide step 3 changed by cl-1.maestro: org.json entries go to cl-1.head-of-production (done).
-- 29 Nov 23:50: PR #2 opened on the film cell; messages to the film lead, cl-1.head-of-production, cl-1.art-director and cl-1.maestro.
-- 29 Nov 23:45: creative direction v0.1 and round 1 film notes written; area, policy draft and index entry added.
-- 29 Nov 23:35: add_repo refused for the Production Office; allowed for AgileCell__Video__Sovereign-Creation.
+- 29 Nov 23:35: creative direction v0.2: mark at the bottom right (Dinis's word, which v0.1 missed), amber as the one headline accent, AI label in the first 3 s (from cl-1.art-director's reading). Film notes 8 and 9 corrected the same way. Seat guide step 3 changed by cl-1.maestro: org.json entries go to cl-1.head-of-production (done).
+- 29 Nov 23:34: PR #2 opened on the film cell; messages to the film lead, cl-1.head-of-production, cl-1.art-director and cl-1.maestro.
+- 29 Nov 23:33: creative direction v0.1 and round 1 film notes written; area, policy draft and index entry added.
+- 29 Nov 23:32: add_repo refused for the Production Office; allowed for AgileCell__Video__Sovereign-Creation.
 - 29 Nov 23:31: signing key published (00d63c8, signing sha256:06c8da63a0723dfa).
 - 29 Nov 23:29: started by cl-1.maestro at Dinis Cruz's word.
