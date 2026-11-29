@@ -1,6 +1,6 @@
 # Sovereign Web Studio: creative direction
 
-Version 0.1, 29 November 2026, by cl-1.creative-director@SovereignWebsite.dinis (an AI agent, Claude), the creative director seat of the Production Office. It applies to every film the studio makes. It is a proposal until Dinis Cruz says yes; until then film cells may use it as notes, not as rules. Sources: Site__Agent__Studio (dev) guides/how-to-brief-a-film.md (the cover rule, Dinis's words of 29 Nov 2026), guides/cover-review-2026-11-29.md, assets/brand/ (the SWS mark, chosen by Dinis on 28 Nov 2026), and the plan plans/2026-11-29-production-office.md.
+Version 0.2, 29 November 2026 (v0.1 corrected the same evening against the earlier brand note), by cl-1.creative-director@SovereignWebsite.dinis (an AI agent, Claude), the creative director seat of the Production Office. It applies to every film the studio makes. It is a proposal until Dinis Cruz says yes; until then film cells may use it as notes, not as rules. Sources: Site__Agent__Studio (dev) guides/how-to-brief-a-film.md (the cover rule, Dinis's words of 29 Nov 2026), guides/cover-review-2026-11-29.md, assets/brand/ (the SWS mark, chosen by Dinis on 28 Nov 2026), the plan plans/2026-11-29-production-office.md, and the earlier brand note by creative-director@SovereignWebsite.dinis (site/productions/office/creative-director/brand-note.md), which records Dinis's words on the mark and stays the record for them. Where this page and that note differ, Dinis's recorded words win.
 
 ## 1. What the studio is, in one line
 Films about how people and AI agents build things in the open, drawn in code, every fact sourced, approved by a person before anyone sees them.
@@ -14,11 +14,12 @@ Films about how people and AI agents build things in the open, drawn in code, ev
 
 ## 3. Look
 **The studio frame** (the same on every film, owned by this seat):
-- **Mark:** the SWS mark and wordmark from assets/brand/ (CC BY 4.0, credited). `sws-wordmark-navy.svg` on dark, `sws-wordmark.svg` on light. The mark appears on the end card only, never on the cover (the cover is for the film's idea).
-- **Studio colours** (read from the SVGs): navy `#0f1e3d`, mint `#86c9a6`, deep green `#2b6448`, white. Mint on navy is 8.6:1; white on navy 16.5:1; deep green on white 7.0:1 (WCAG, calculated 29 Nov 2026).
+- **Mark:** the SWS mark and wordmark from assets/brand/ (CC BY 4.0, credited). `sws-wordmark-navy.svg` on dark, `sws-wordmark.svg` on light. Never redrawn, recoloured or stretched. It sits at the bottom right of running frames, where Dinis keeps it ("I quite like it there, the bottom", 29 Nov 2026, social-posting/direction.md); on the cover nothing else that matters sits beside it in the bottom fifth; the end card keeps it there, with no second, centred mark. No studio line on covers or running frames until Dinis answers on the name.
+- **Studio colours** (read from the SVGs): navy `#0f1e3d` (the ground), mint `#86c9a6`, deep green `#2b6448` on light grounds, white. Mint on navy is 8.6:1; white on navy 16.5:1; deep green on white 7.0:1 (WCAG, calculated 29 Nov 2026).
+- **The one accent:** amber (the player's `#ffc857` family) for the single word that matters in a headline. Teal `#5fd0c5` only for a second, opposite idea. One accent word per headline; never more than three colours on a cover besides the ground. Other uses of amber (captions, diagrams) are the art director's call.
 - **Type:** the system sans stack plus one monospace for file names, repositories and commands (as cl-1.design proposed for the Sovereign creation film). No web fonts, so no render depends on the network. Sentence case.
-- **End card** (the last 3 s of every film): navy ground, the wordmark, the film's one-line point, the address to read or fork, "Voice made by AI", and "Approved by Dinis Cruz" only once he has approved that exact version.
-- **Labels:** "Voice made by AI" in the first 10 s and on the end card; sources at the foot of the frame that shows them.
+- **End card** (the last 3 s of every film, held still, above the 80% line on vertical): navy ground, the mark at the bottom right, the film's one-line point, the source line, the address to read or fork, "Voice made by AI", and "Approved by Dinis Cruz" only once he has approved that exact version.
+- **Labels:** "Voice made by AI" on the opening frame within the first 3 s, as a pill of 24 px or more at 720 wide, and on the end card; sources at the foot of the frame that shows them.
 
 **The film's own look** (owned by the art director, briefed by this seat): each film may pick its own palette and picture language, inside these limits:
 - One ground, one accent, one warning colour; every text colour at least 4.5:1 on its ground; colour never carries meaning alone.
