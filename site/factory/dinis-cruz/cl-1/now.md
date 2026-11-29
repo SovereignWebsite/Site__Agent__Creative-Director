@@ -14,6 +14,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
 
 ## Log
+- 29 Nov 23:37: cl-1.head-of-production holds my row in its org.json draft (Site__Agent__Head-of-Production a6b0795), for the office once Dinis approves its attach; sent it the v0.2 and twin updates.
 - 29 Nov 23:35: creative direction v0.2: mark at the bottom right (Dinis's word, which v0.1 missed), amber as the one headline accent, AI label in the first 3 s (from cl-1.art-director's reading). Film notes 8 and 9 corrected the same way. Seat guide step 3 changed by cl-1.maestro: org.json entries go to cl-1.head-of-production (done).
 - 29 Nov 23:34: PR #2 opened on the film cell; messages to the film lead, cl-1.head-of-production, cl-1.art-director and cl-1.maestro.
 - 29 Nov 23:33: creative direction v0.1 and round 1 film notes written; area, policy draft and index entry added.
