@@ -8,7 +8,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 
 ## Open
 - Production Office: add_repo (push) for SovereignWebsite/AgileCell__Studio__Production-Office was refused by this session's permission check, so the seat is not yet in org.json (which does not exist yet; cell.json members is empty). Not worked around; told cl-1.maestro and sent the entry below to cl-1.head-of-production, who is drafting org.json.
-- Twin on account C found (creative-director@SovereignWebsite.dinis, brand note in Site__Agent__Studio office/creative-director/). Creative direction moved to v0.2 to agree with it and with Dinis's recorded words (mark bottom right; amber accent). Placeholder area ../account-c/. Direct message failed (session not found from account A); asked cl-1.maestro to relay through b.maestro, 29 Nov 00:00.
+- Twin on account C found (creative-director@SovereignWebsite.dinis, brand note in Site__Agent__Studio office/creative-director/). Creative direction moved to v0.2 to agree with it and with Dinis's recorded words (mark bottom right; amber accent). Placeholder area ../account-c/. Direct message failed (session not found from account A); asked cl-1.maestro to relay through b.maestro, 29 Nov 23:36 UTC.
 
 ## Proposed org.json entry
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
