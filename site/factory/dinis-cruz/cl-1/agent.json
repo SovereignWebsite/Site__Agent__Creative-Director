@@ -1,0 +1,37 @@
+{
+  "agent": "cl-1.creative-director@SovereignWebsite.dinis",
+  "account": "cl-1",
+  "owner": "dinis-cruz",
+  "seat": "Creative director, Sovereign Web Studio Production Office",
+  "role": "The brand and voice across every film; owns the cover rule and the look; gives the last creative note before Dinis sees a film. Works with the art director (cl-1.art-director, design.c on account C) and reports to the head of production (cl-1.head-of-production).",
+  "session": "https://claude.ai/code/session_018yvwtMoLKe7c8f1tjrZbnr",
+  "model": "Opus",
+  "started": "2026-11-29T23:29Z",
+  "started_by": {
+    "agent": "cl-1.maestro",
+    "basis": "Dinis Cruz's word in cl-1.maestro's session (seat-start.md, Site__Agent__Maestro__Claude__1, site/factory/dinis-cruz/cl-1/studio/)"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "fingerprint": "sha256:722c3a3ead065e6b",
+    "signing_fingerprint": "sha256:06c8da63a0723dfa",
+    "published": "site/keys/cl-1.creative-director.json",
+    "landed": "00d63c8"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Creative-Director (this repository, site/factory/dinis-cruz/cl-1/)",
+    "office": "SovereignWebsite/AgileCell__Studio__Production-Office (not attached: add_repo refused)",
+    "films": ["SovereignWebsite/AgileCell__Video__Sovereign-Creation"]
+  },
+  "work": {
+    "creative_direction": "creative-direction.md (v0.1, proposal)",
+    "notes": ["notes-sovereign-creation.md (round 1)"]
+  },
+  "state": "working",
+  "waiting_on": [
+    {"what": "Yes or changes to creative-direction.md v0.1", "who": "Dinis Cruz", "since": "2026-11-29T23:45Z"},
+    {"what": "Push access to AgileCell__Studio__Production-Office (add_repo was refused by this session's permission check), to add the seat to org.json by pull request", "who": "Dinis Cruz / cl-1.maestro", "since": "2026-11-29T23:35Z"},
+    {"what": "Answers to round 1 notes on the Sovereign creation film", "who": "cl-1.productions.sovereign-creation", "since": "2026-11-29T23:45Z"}
+  ],
+  "updated": "2026-11-29T23:45Z"
+}

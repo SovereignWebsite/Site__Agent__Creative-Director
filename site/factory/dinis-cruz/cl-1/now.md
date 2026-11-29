@@ -1,0 +1,20 @@
+# Now
+
+cl-1.creative-director, account A. Newest first, UTC.
+
+## State
+- Creative direction v0.1 written (creative-direction.md): waiting on Dinis's yes.
+- Round 1 notes on the Sovereign creation film (notes-sovereign-creation.md): sent to its film lead by pull request and message.
+
+## Open
+- Production Office: add_repo (push) for SovereignWebsite/AgileCell__Studio__Production-Office was refused by this session's permission check, so the seat is not yet in org.json (which does not exist yet; cell.json members is empty). Not worked around; told cl-1.maestro. The proposed entry is below.
+- No twin on account C for this seat, so no placeholder area.
+
+## Proposed org.json entry
+`{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
+
+## Log
+- 29 Nov 23:45: creative direction v0.1 and round 1 film notes written; area, policy draft and index entry added.
+- 29 Nov 23:35: add_repo refused for the Production Office; allowed for AgileCell__Video__Sovereign-Creation.
+- 29 Nov 23:31: signing key published (00d63c8, signing sha256:06c8da63a0723dfa).
+- 29 Nov 23:29: started by cl-1.maestro at Dinis Cruz's word.

@@ -1,0 +1,29 @@
+{
+  "about": "Draft ABP entry for the creative director seat, for b.abp to review. Not in force until reviewed and Dinis Cruz says yes; site/policy/abp.json stays the policy of this repository.",
+  "status": "draft",
+  "seat": "creative-director",
+  "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"},
+  "may_change": [
+    "site/factory/dinis-cruz/cl-1/**",
+    "site/factory/index.json",
+    "site/keys/cl-1.creative-director.json",
+    "README.md"
+  ],
+  "elsewhere_by_pull_request_only": [
+    "film cells: film/reviews/creative-director.md",
+    "AgileCell__Studio__Production-Office: org.json (this seat's entry)",
+    "Site__Agent__Studio: site/productions/guides/how-to-brief-a-film.md (the cover rule)"
+  ],
+  "needs_dinis_yes": [
+    "the creative direction becoming binding",
+    "any change to the cover rule, the studio mark or colours",
+    "site/policy/**", ".github/**", "CLAUDE.md"
+  ],
+  "branches": ["dev"],
+  "never": [
+    "push to main", "post or publish anything", "start a session",
+    "print, commit or read a private key or token",
+    "name a private person without consent", "invent a fact",
+    "rewrite history"
+  ]
+}
