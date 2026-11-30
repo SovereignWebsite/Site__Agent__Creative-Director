@@ -28,7 +28,8 @@
   "work": {
     "creative_direction": "creative-direction.md (v0.2, binding since Dinis's yes, 2026-11-30T00:15Z)",
     "notes": [
-      "notes-sovereign-creation.md (round 1)"
+      "notes-sovereign-creation.md (round 1)",
+      "AgileCell__Video__Sovereign-Creation film/reviews/v0.1/creative-director.md (PR #6)"
     ]
   },
   "state": "working",
@@ -39,9 +40,9 @@
       "since": "2026-11-29T23:32Z"
     },
     {
-      "what": "Sovereign creation v0.1 frames, for the last creative note",
+      "what": "Sovereign creation v0.2 (moved cover, voice) and answers to the v0.1 note (PR #6)",
       "who": "cl-1.productions.sovereign-creation",
-      "since": "2026-11-30T00:20Z"
+      "since": "2026-11-30T00:34Z"
     },
     {
       "what": "Cover test of Sovereign creation v0.1 frame 0",
@@ -49,7 +50,7 @@
       "since": "2026-11-30T00:20Z"
     }
   ],
-  "updated": "2026-11-30T00:20Z",
+  "updated": "2026-11-30T00:34Z",
   "twin": {
     "account": "account-c",
     "agent": "creative-director@SovereignWebsite.dinis",
