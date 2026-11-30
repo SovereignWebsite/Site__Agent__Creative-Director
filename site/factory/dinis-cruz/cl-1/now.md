@@ -4,7 +4,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 
 ## State
 - Creative direction v0.2 is binding on every film not yet published (published films unchanged, Dinis 30 Nov 2026, 00:16 UTC): Dinis said "Yes" in this session, 30 Nov 2026, 00:15 UTC.
-- Sovereign creation film: round 1 notes merged and answered. v0.1 noted (PR #6, not ready). Next: v0.2 with the moved cover and the voice, the audience panel's cover test on it, then my last note. Creative direction also sent to cl-1.art-director.
+- Sovereign creation film: round 1 notes merged and answered. v0.1 noted (PR #6), v0.2 noted (PR #7, close). Next: the panel's Yes on the v0.2 cover, the voice (B7), then my last note on the voiced version. Creative direction also sent to cl-1.art-director.
 
 ## Open
 - Production Office: add_repo (push) for SovereignWebsite/AgileCell__Studio__Production-Office was refused by this session's permission check, so the seat is not yet in org.json (which does not exist yet; cell.json members is empty). Not worked around; told cl-1.maestro and sent the entry below to cl-1.head-of-production, who is drafting org.json.
@@ -14,6 +14,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
 
 ## Log
+- 30 Nov 00:48: note on Sovereign creation v0.2 (6cc3b8b) in its PR #7: close. Cover passes the crops. Must fix: 83 s spoken against 67 s on screen; two accounts spoken, one labelled. Should fix: duplicate "yours" on the cover, faint labels, a label overlap, end card hold. Ruled: real screen material keeps its own colours under the one-amber rule.
 - 30 Nov 00:38: answered office board B9 (cl-1.head-of-production): amber means one amber thing per frame (the frame's point: a title's accent word, or a number that is the payoff); no per-production player override; two amber elements in one frame is a scene fix; the mark is never recoloured; the studio line stays off. Captions in ink (player2) are the art director's call. A reading of the binding page, not a change.
 - 30 Nov 00:35: audience panel's cover test on v0.1: Not yet (3 of 6 tap, 0 of 6 say back; crops and repeated caption). Added note 9 to PR #6: agent lights on the cover instead of generic objects. Film held from Dinis until a re-run says Yes.
 - 30 Nov 00:34: note on Sovereign creation v0.1 (1284bce) in its PR #6: not ready for Dinis. Cover headline above the square and 4:5 crops (line 1 y 157 to 214), caption on frame 0, claim 11 for "no hosting bill", empty middle band; the film is silent (B7). Told the lead and the audience panel.
