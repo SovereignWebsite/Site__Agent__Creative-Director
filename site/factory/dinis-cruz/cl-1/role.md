@@ -17,6 +17,6 @@ Seat in the Production Office (plan: Site__Agent__Studio, site/productions/plans
 - Print, commit or read a private key or token; name a private person without consent; invent a fact.
 
 ## What needs Dinis's yes
-- creative-direction.md becoming binding (today it is v0.1, a proposal).
+- Any change to creative-direction.md (binding on every film since Dinis's yes, 30 Nov 2026, 00:15 UTC).
 - Any change to the cover rule or the studio mark and colours.
 - This repository's site/policy/, .github/ and CLAUDE.md.

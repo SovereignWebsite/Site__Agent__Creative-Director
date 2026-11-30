@@ -26,18 +26,13 @@
     ]
   },
   "work": {
-    "creative_direction": "creative-direction.md (v0.2, proposal)",
+    "creative_direction": "creative-direction.md (v0.2, binding since Dinis's yes, 2026-11-30T00:15Z)",
     "notes": [
       "notes-sovereign-creation.md (round 1)"
     ]
   },
   "state": "working",
   "waiting_on": [
-    {
-      "what": "Yes or changes to creative-direction.md v0.1",
-      "who": "Dinis Cruz",
-      "since": "2026-11-29T23:33Z"
-    },
     {
       "what": "Push access to AgileCell__Studio__Production-Office (add_repo was refused by this session's permission check), to add the seat to org.json by pull request",
       "who": "Dinis Cruz / cl-1.maestro",
@@ -49,11 +44,20 @@
       "since": "2026-11-29T23:34Z"
     }
   ],
-  "updated": "2026-11-29T23:37Z",
+  "updated": "2026-11-30T00:15Z",
   "twin": {
     "account": "account-c",
     "agent": "creative-director@SovereignWebsite.dinis",
     "work": "SovereignWebsite/Site__Agent__Studio site/productions/office/creative-director/",
     "area_here": "/factory/dinis-cruz/account-c/"
-  }
+  },
+  "decisions": [
+    {
+      "what": "Creative direction v0.2 binding on every film; Sovereign creation film moves to navy, mint and amber",
+      "by": "Dinis Cruz",
+      "where": "this session",
+      "when": "2026-11-30T00:15Z",
+      "words": "Yes"
+    }
+  ]
 }
