@@ -14,6 +14,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
 
 ## Log
+- 30 Nov 00:35: audience panel's cover test on v0.1: Not yet (3 of 6 tap, 0 of 6 say back; crops and repeated caption). Added note 9 to PR #6: agent lights on the cover instead of generic objects. Film held from Dinis until a re-run says Yes.
 - 30 Nov 00:34: note on Sovereign creation v0.1 (1284bce) in its PR #6: not ready for Dinis. Cover headline above the square and 4:5 crops (line 1 y 157 to 214), caption on frame 0, claim 11 for "no hosting bill", empty middle band; the film is silent (B7). Told the lead and the audience panel.
 - 30 Nov 00:20: Sovereign creation PR #2 merged (f422514); all eleven notes answered (film/reviews/answers-round-1.md): ten done, cover test deferred to v0.1. Working title now "Yours to fork"; cover headline is pick A. Asked that the cover test be cl-1.audience-panel's grid test, not only cl-1.critic's round; briefed the panel.
 - 30 Nov 00:16: Dinis: "we don't need to change the videos already published". The direction covers unpublished films only; recorded in creative-direction.md. Art director and head of production told.
