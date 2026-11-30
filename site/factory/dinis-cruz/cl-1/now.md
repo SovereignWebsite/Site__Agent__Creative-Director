@@ -4,7 +4,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 
 ## State
 - Creative direction v0.2 is binding on every film not yet published (published films unchanged, Dinis 30 Nov 2026, 00:16 UTC): Dinis said "Yes" in this session, 30 Nov 2026, 00:15 UTC.
-- Round 1 notes on the Sovereign creation film (notes-sovereign-creation.md): sent to its film lead by pull request (AgileCell__Video__Sovereign-Creation PR #2) and message. Creative direction also sent to cl-1.art-director.
+- Sovereign creation film: round 1 notes merged and answered. Next: v0.1 frames from the lead for my last creative note, and the audience panel's cover test on frame 0. Creative direction also sent to cl-1.art-director.
 
 ## Open
 - Production Office: add_repo (push) for SovereignWebsite/AgileCell__Studio__Production-Office was refused by this session's permission check, so the seat is not yet in org.json (which does not exist yet; cell.json members is empty). Not worked around; told cl-1.maestro and sent the entry below to cl-1.head-of-production, who is drafting org.json.
@@ -14,6 +14,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
 
 ## Log
+- 30 Nov 00:20: Sovereign creation PR #2 merged (f422514); all eleven notes answered (film/reviews/answers-round-1.md): ten done, cover test deferred to v0.1. Working title now "Yours to fork"; cover headline is pick A. Asked that the cover test be cl-1.audience-panel's grid test, not only cl-1.critic's round; briefed the panel.
 - 30 Nov 00:16: Dinis: "we don't need to change the videos already published". The direction covers unpublished films only; recorded in creative-direction.md. Art director and head of production told.
 - 30 Nov 00:15: Dinis's yes: creative direction v0.2 binding on every film, starting with the Sovereign creation film's move to navy, mint and amber. Film lead, art director and head of production told.
 - 29 Nov 23:37: cl-1.head-of-production holds my row in its org.json draft (Site__Agent__Head-of-Production a6b0795), for the office once Dinis approves its attach; sent it the v0.2 and twin updates.
