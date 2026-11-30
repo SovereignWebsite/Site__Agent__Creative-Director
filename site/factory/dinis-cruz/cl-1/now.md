@@ -7,6 +7,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 - Sovereign creation film: round 1 notes merged and answered. Last creative note given on v0.5 (PR #16): ready for Dinis after one small fix. Earlier notes: PRs #2, #6, #7, #9, #11. Next: the panel's Yes on the v0.2 cover, the voice (B7), then my last note on the voiced version. Creative direction also sent to cl-1.art-director.
 
 ## Open
+- Ask Dinis: should "Voice made by AI on the credits only" apply to every film (a change to creative-direction.md), or to Sovereign creation only?
 - Propose to Dinis: add his note on stock icons to the creative direction's look section (needs his yes, as every change to the page does).
 - For Dinis when Sovereign creation reaches him: the cover headline is "Yours to keep." (passed the panel); "Yours to fork." lost by one synthetic viewer. His choice.
 - Production Office: add_repo (push) for SovereignWebsite/AgileCell__Studio__Production-Office was refused by this session's permission check, so the seat is not yet in org.json (which does not exist yet; cell.json members is empty). Not worked around; told cl-1.maestro and sent the entry below to cl-1.head-of-production, who is drafting org.json.
@@ -16,6 +17,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
 
 ## Log
+- 30 Nov 15:47: Dinis on Sovereign creation v0.9 (relayed by its lead): content great; audio off in places and the credits had no voice; "Voice made by AI" not needed all the time, on the credits is fine. Recorded as a one-film exception in exceptions.md. Asked Dinis whether it should apply to every film.
 - 30 Nov 14:17: last creative note on estate debrief v0.10 (9243cf9): it answers Dinis's note (living map, asks as real things), ready for Dinis after trims. Fast run to 4 s, schedules folded into the map, films scene to 6 s: about 2:20, accepted over my 2 minutes. Branch prose cut to one line; the amber question marks on the ABP page made white or mint.
 - 30 Nov 14:02: estate debrief v0.10 treatment (living map; Dinis asked, after v0.9, for it to be "very visual"). Notes sent: under 2 minutes, with the top three asks in full and seven fast; the asks before the tour; ten amber nodes allowed as one set of asks; objects from the Sovereign creation kit as its second-film test (cl-1.art-director told); map labels at 24 px or more. Frames due about 15:00 UTC.
 - 30 Nov 01:53: lead confirmed the rented stack shows at 11.8 and 12.4 s ("servers") and fades at 13.0 s ("rent"). Nothing left from me on Sovereign creation v0.8; it goes to Dinis with my three points.
