@@ -4,7 +4,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 
 ## State
 - Creative direction v0.2 is binding on every film not yet published (published films unchanged, Dinis 30 Nov 2026, 00:16 UTC): Dinis said "Yes" in this session, 30 Nov 2026, 00:15 UTC.
-- Sovereign creation film: round 1 notes merged and answered. v0.1 noted (PR #6), v0.2 noted (PR #7, close). Next: the panel's Yes on the v0.2 cover, the voice (B7), then my last note on the voiced version. Creative direction also sent to cl-1.art-director.
+- Sovereign creation film: round 1 notes merged and answered. v0.1 (PR #6), v0.2 (PR #7, #9) and v0.3 (PR #11, ready from the creative side, but silent) noted. Next: the panel's Yes on the v0.2 cover, the voice (B7), then my last note on the voiced version. Creative direction also sent to cl-1.art-director.
 
 ## Open
 - Production Office: add_repo (push) for SovereignWebsite/AgileCell__Studio__Production-Office was refused by this session's permission check, so the seat is not yet in org.json (which does not exist yet; cell.json members is empty). Not worked around; told cl-1.maestro and sent the entry below to cl-1.head-of-production, who is drafting org.json.
@@ -14,6 +14,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
 
 ## Log
+- 30 Nov 00:56: note on Sovereign creation v0.3 (f2d2ccd) in its PR #11: ready from the creative side, but silent. The cover passes the crops and the bottom fifth (pill y 961 to 982); one small nudge: the pill touches the fork. Left before Dinis: the panel's Yes on fork or keep, the voice (B7), and my last note after one watch with sound.
 - 30 Nov 00:49: lead took all six v0.2 notes for v0.3. Studio manager: no player change is needed for the AI pill, since each film sets safe_area.label (top at 0.755 or higher, so the whole pill clears y 1024). Asked for a studio-wide default in player2.js, through cl-1.head-of-production once account C agrees who owns the shared file. Until then I check the setting in each film's notes.
 - 30 Nov 00:49: panel on the v0.2 cover: Not yet, but close (4 of 6 tap; say-back short). Ruled on the rule collision: the AI pill sits above the bottom fifth (at or above y 1000 on frame 0, above the 80% line on every frame); told the studio manager about player2.js. Notes 7 to 9 in PR #9 (PR #7 merged first): pill, "4 AI agents" in the tab, compare "Yours to fork." with "Yours to keep.".
 - 30 Nov 00:48: note on Sovereign creation v0.2 (6cc3b8b) in its PR #7: close. Cover passes the crops. Must fix: 83 s spoken against 67 s on screen; two accounts spoken, one labelled. Should fix: duplicate "yours" on the cover, faint labels, a label overlap, end card hold. Ruled: real screen material keeps its own colours under the one-amber rule.

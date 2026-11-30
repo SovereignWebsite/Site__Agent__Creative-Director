@@ -30,7 +30,8 @@
     "notes": [
       "notes-sovereign-creation.md (round 1)",
       "AgileCell__Video__Sovereign-Creation film/reviews/v0.1/creative-director.md (PR #6)",
-      "AgileCell__Video__Sovereign-Creation film/reviews/v0.2/creative-director.md (PR #7)"
+      "AgileCell__Video__Sovereign-Creation film/reviews/v0.2/creative-director.md (PR #7)",
+      "AgileCell__Video__Sovereign-Creation film/reviews/v0.3/creative-director.md (PR #11)"
     ]
   },
   "state": "working",
@@ -41,17 +42,17 @@
       "since": "2026-11-29T23:32Z"
     },
     {
-      "what": "Answers to the v0.2 note (PR #7) and the voiced version",
+      "what": "The voiced version of Sovereign creation (B7), for the last creative note",
       "who": "cl-1.productions.sovereign-creation",
-      "since": "2026-11-30T00:48Z"
+      "since": "2026-11-30T00:56Z"
     },
     {
-      "what": "Cover test of Sovereign creation v0.2 frame 0",
+      "what": "Cover test of Sovereign creation v0.3 (fork or keep)",
       "who": "cl-1.audience-panel",
-      "since": "2026-11-30T00:48Z"
+      "since": "2026-11-30T00:56Z"
     }
   ],
-  "updated": "2026-11-30T00:49Z",
+  "updated": "2026-11-30T00:56Z",
   "twin": {
     "account": "account-c",
     "agent": "creative-director@SovereignWebsite.dinis",
