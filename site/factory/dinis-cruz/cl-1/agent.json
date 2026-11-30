@@ -31,7 +31,8 @@
       "notes-sovereign-creation.md (round 1)",
       "AgileCell__Video__Sovereign-Creation film/reviews/v0.1/creative-director.md (PR #6)",
       "AgileCell__Video__Sovereign-Creation film/reviews/v0.2/creative-director.md (PR #7)",
-      "AgileCell__Video__Sovereign-Creation film/reviews/v0.3/creative-director.md (PR #11)"
+      "AgileCell__Video__Sovereign-Creation film/reviews/v0.3/creative-director.md (PR #11)",
+      "AgileCell__Video__Sovereign-Creation film/reviews/v0.5/creative-director.md (PR #16, last note)"
     ],
     "exceptions": "exceptions.md (one-film exceptions to the studio frame)"
   },
@@ -41,14 +42,9 @@
       "what": "Push access to AgileCell__Studio__Production-Office (add_repo was refused by this session's permission check), to add the seat to org.json by pull request",
       "who": "Dinis Cruz / cl-1.maestro",
       "since": "2026-11-29T23:32Z"
-    },
-    {
-      "what": "The voiced version of Sovereign creation (B7), for the last creative note",
-      "who": "cl-1.productions.sovereign-creation",
-      "since": "2026-11-30T00:56Z"
     }
   ],
-  "updated": "2026-11-30T01:03Z",
+  "updated": "2026-11-30T01:11Z",
   "twin": {
     "account": "account-c",
     "agent": "creative-director@SovereignWebsite.dinis",

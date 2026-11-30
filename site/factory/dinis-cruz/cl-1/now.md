@@ -4,7 +4,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 
 ## State
 - Creative direction v0.2 is binding on every film not yet published (published films unchanged, Dinis 30 Nov 2026, 00:16 UTC): Dinis said "Yes" in this session, 30 Nov 2026, 00:15 UTC.
-- Sovereign creation film: round 1 notes merged and answered. v0.1 (PR #6), v0.2 (PR #7, #9) and v0.3 (PR #11, ready from the creative side, but silent) noted. Next: the panel's Yes on the v0.2 cover, the voice (B7), then my last note on the voiced version. Creative direction also sent to cl-1.art-director.
+- Sovereign creation film: round 1 notes merged and answered. Last creative note given on v0.5 (PR #16): ready for Dinis after one small fix. Earlier notes: PRs #2, #6, #7, #9, #11. Next: the panel's Yes on the v0.2 cover, the voice (B7), then my last note on the voiced version. Creative direction also sent to cl-1.art-director.
 
 ## Open
 - For Dinis when Sovereign creation reaches him: the cover headline is "Yours to keep." (passed the panel); "Yours to fork." lost by one synthetic viewer. His choice.
@@ -15,6 +15,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
 
 ## Log
+- 30 Nov 01:11: last creative note on Sovereign creation v0.5, voiced (8663514), in its PR #16: ready for Dinis after one fix (the copy folder clips the agent ids at about 3 s). I checked the voice by machine transcript (faster-whisper base.en): it matches scenes.json word for word, "Assam" included, and every take fits its scene. Nobody has checked it by ear yet.
 - 30 Nov 01:03: the panel's v0.4 cover test said Not yet only against my rough "pill at or above y 1000" (pill measured y 966 to 1010). Clarified that the test is cover rule check 3: the whole pill ends above y 1024. 1010 passes, so the v0.4 cover is a Yes (5 of 6 tap, 4 of 6 say back). Declined a real path on the copy folder (one more text element). Learning: state rules as the test, not as a target.
 - 30 Nov 01:02: Sovereign creation v0.4 (78efd5c) passes from the creative side: cover clear of the crops and the bottom fifth (pill y 978 to 1000); the end card meets the art director's seven conditions. Two small things for the voiced pass: the cross-fade overprint at 2.5 to 3.2 s (known to the lead) and the caption over the folder at 1.5 s. Waiting on the voiced version (B7) for the last note.
 - 30 Nov 01:00: cl-1.art-director agreed the Sovereign creation end card as a one-film exception, on seven conditions (including a source line on the card). Recorded in exceptions.md, with not-an-ai-video's paper ground copied from account C's brand note.
