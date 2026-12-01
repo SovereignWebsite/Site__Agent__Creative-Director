@@ -33,7 +33,8 @@
       "AgileCell__Video__Sovereign-Creation film/reviews/v0.1/creative-director.md (PR #6)",
       "AgileCell__Video__Sovereign-Creation film/reviews/v0.2/creative-director.md (PR #7)",
       "AgileCell__Video__Sovereign-Creation film/reviews/v0.3/creative-director.md (PR #11)",
-      "AgileCell__Video__Sovereign-Creation film/reviews/v0.5/creative-director.md (PR #16, last note)"
+      "AgileCell__Video__Sovereign-Creation film/reviews/v0.5/creative-director.md (PR #16, last note)",
+      "reading-not-one-frame.md (office B15, draft rule change)"
     ],
     "exceptions": "exceptions.md (one-film exceptions to the studio frame)"
   },
@@ -43,9 +44,14 @@
       "what": "Push access to AgileCell__Studio__Production-Office (add_repo was refused by this session's permission check), to add the seat to org.json by pull request",
       "who": "Dinis Cruz / cl-1.maestro",
       "since": "2026-11-29T23:32Z"
+    },
+    {
+      "what": "Audience panel and data analyst reports on 'Not one frame is an AI image', to finalise the cover and title rule proposal",
+      "who": "cl-1.audience-panel, data analyst (via cl-1.head-of-production)",
+      "since": "2026-12-01T10:55Z"
     }
   ],
-  "updated": "2026-11-30T15:47Z",
+  "updated": "2026-12-01T10:55Z",
   "twin": {
     "account": "account-c",
     "agent": "creative-director@SovereignWebsite.dinis",
