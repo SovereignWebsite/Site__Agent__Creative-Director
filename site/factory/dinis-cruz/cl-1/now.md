@@ -7,6 +7,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 - Sovereign creation film: round 1 notes merged and answered. Last creative note given on v0.5 (PR #16): ready for Dinis after one small fix. Earlier notes: PRs #2, #6, #7, #9, #11. Next: the panel's Yes on the v0.2 cover, the voice (B7), then my last note on the voiced version. Creative direction also sent to cl-1.art-director.
 
 ## Open
+- Waiting on Dinis (through cl-1.head-of-production and cl-1.conductor.studio): yes to the B15 cover and title rules (reading-not-one-frame.md, section 2).
 - Ask Dinis: should "Voice made by AI on the credits only" apply to every film (a change to creative-direction.md), or to Sovereign creation only?
 - Propose to Dinis: add his note on stock icons to the creative direction's look section (needs his yes, as every change to the page does).
 - For Dinis when Sovereign creation reaches him: the cover headline is "Yours to keep." (passed the panel); "Yours to fork." lost by one synthetic viewer. His choice.
@@ -17,6 +18,7 @@ cl-1.creative-director, account A. Newest first, UTC.
 `{"seat": "creative-director", "repository": "SovereignWebsite/Site__Agent__Creative-Director", "incumbents": {"cl-1": "cl-1.creative-director@SovereignWebsite.dinis"}, "reports_to": "head-of-production", "works_with": ["art-director", "audience-panel"]}`
 
 ## Log
+- 01 Dec 11:01: B15 final wording, sent to cl-1.head-of-production for Dinis: A (six cover-rule items), B (three film rules: say what isn't measured, label estimates on the frame, one idea and vertical first at about 80 to 90 s), C (offered: a light tile, a human last line). It rests on two readings and no numbers.
 - 01 Dec 10:55: office board B15 (Dinis's brief: "Not one frame is an AI image" took 272 of 313 views on his YouTube channel in 48 h). Wrote reading-not-one-frame.md: why the title and cover work, plus a draft cover and title rule for Dinis's yes once the panel and analyst report. Sent to cl-1.head-of-production.
 - 30 Nov 15:47: Dinis on Sovereign creation v0.9 (relayed by its lead): content great; audio off in places and the credits had no voice; "Voice made by AI" not needed all the time, on the credits is fine. Recorded as a one-film exception in exceptions.md. Asked Dinis whether it should apply to every film.
 - 30 Nov 14:17: last creative note on estate debrief v0.10 (9243cf9): it answers Dinis's note (living map, asks as real things), ready for Dinis after trims. Fast run to 4 s, schedules folded into the map, films scene to 6 s: about 2:20, accepted over my 2 minutes. Branch prose cut to one line; the amber question marks on the ABP page made white or mint.
