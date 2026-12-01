@@ -49,9 +49,14 @@
       "what": "Yes or changes to the B15 cover and title rules (reading-not-one-frame.md, section 2)",
       "who": "Dinis Cruz",
       "since": "2026-12-01T11:01Z"
+    },
+    {
+      "what": "Padel plays v0.1, panel and story editor notes, then my note",
+      "who": "cl-1.productions.padel-plays",
+      "since": "2026-12-01T15:49Z"
     }
   ],
-  "updated": "2026-12-01T11:05Z",
+  "updated": "2026-12-01T15:49Z",
   "twin": {
     "account": "account-c",
     "agent": "creative-director@SovereignWebsite.dinis",
