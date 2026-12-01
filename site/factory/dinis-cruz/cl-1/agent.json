@@ -23,7 +23,8 @@
     "office": "SovereignWebsite/AgileCell__Studio__Production-Office (not attached: add_repo refused)",
     "films": [
       "SovereignWebsite/AgileCell__Video__Sovereign-Creation",
-      "SovereignWebsite/AgileCell__Video__Estate-Debrief"
+      "SovereignWebsite/AgileCell__Video__Estate-Debrief",
+      "SovereignWebsite/AgileCell__Video__Padel-Plays"
     ]
   },
   "work": {
@@ -51,12 +52,12 @@
       "since": "2026-12-01T11:01Z"
     },
     {
-      "what": "Padel plays v0.1, panel and story editor notes, then my note",
+      "what": "Padel plays v0.3 frames (full cover and two one-play covers), for the last note",
       "who": "cl-1.productions.padel-plays",
-      "since": "2026-12-01T15:49Z"
+      "since": "2026-12-01T16:01Z"
     }
   ],
-  "updated": "2026-12-01T15:49Z",
+  "updated": "2026-12-01T16:01Z",
   "twin": {
     "account": "account-c",
     "agent": "creative-director@SovereignWebsite.dinis",
