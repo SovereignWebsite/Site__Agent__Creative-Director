@@ -36,7 +36,7 @@
       "AgileCell__Video__Sovereign-Creation film/reviews/v0.3/creative-director.md (PR #11)",
       "AgileCell__Video__Sovereign-Creation film/reviews/v0.5/creative-director.md (PR #16, last note)",
       "reading-not-one-frame.md (office B15, draft rule change)",
-      "AgileCell__Video__Padel-Plays v0.3 frame 0s: last note by message, 01 Dec 16:17 UTC"
+      "AgileCell__Video__Padel-Plays v0.4 frame 0s: last note by message, 01 Dec 16:20 UTC (replaces the v0.3 note)"
     ],
     "exceptions": "exceptions.md (one-film exceptions to the studio frame)"
   },
@@ -58,7 +58,7 @@
       "since": "2026-12-01T16:01Z"
     }
   ],
-  "updated": "2026-12-01T16:17:23Z",
+  "updated": "2026-12-01T16:20:15Z",
   "twin": {
     "account": "account-c",
     "agent": "creative-director@SovereignWebsite.dinis",
