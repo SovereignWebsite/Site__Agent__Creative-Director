@@ -15,9 +15,14 @@
           "agent": "creative-director@SovereignWebsite.dinis",
           "agent_json": null,
           "note": "placeholder; works from Site__Agent__Studio site/productions/office/creative-director/"
+        },
+        {
+          "account": "cl-4",
+          "agent": "cl-4.production-office.creative-director@dinis",
+          "agent_json": "/factory/dinis-cruz/cl-4/production-office/creative-director/agent.json"
         }
       ]
     }
   ],
-  "updated": "2026-11-29T23:37Z"
+  "updated": "2026-12-07T04:10Z"
 }

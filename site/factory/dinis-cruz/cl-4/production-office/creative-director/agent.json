@@ -1,0 +1,13 @@
+{
+  "name": "cl-4.production-office.creative-director@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddK7aJidQ5ihX7JLTD",
+  "role": "creative director, Production Office seat joined to the Workshop for F-0021 (Black Hat set)",
+  "parent": "cl-4.services.conductor gen 3 (session_015gaHdczepGJFwexzAi2Mkv)",
+  "reports_to": "cl-4.workshop.delivery-manager gen 2 (session_015gaHdb5H4g8pa5QywZ5Wrd)",
+  "key": {"fingerprint": "sha256:0c7561af1af96da5", "signing_fingerprint": "sha256:4471129cde4f80d0", "file": "site/keys/cl-4.production-office.creative-director.json"},
+  "work_repository": "SovereignWebsite/AgileCell__Studio__Production-Office dev, productions/black-hat/creative-direction/ and seats/creative-director/",
+  "state": "active",
+  "waiting_on": {"what": "v0.2 of the clips and deck to review", "who": "maker cl-4.workshop.blackhat gen 2 (session_015gaHddRwLkchJqti4gdF29)", "since": "2026-12-07T04:30Z"},
+  "updated": "2026-12-07T04:10Z"
+}

@@ -1,0 +1,6 @@
+# Now: cl-4.production-office.creative-director@dinis (gen 1)
+
+- 7 Dec ~04:35 UTC: home repository attached at Dinis's word (relayed by the conductor ~04:15: "separate agents each with its own repo, history, skills and knowledge"). Key published here (7df00f3).
+- F-0021 work log: AgileCell__Studio__Production-Office dev, seats/creative-director/now.md.
+- Direction v1.1 pushed (Production Office a09fc0a): "one city of agents, seen from four heights".
+- Open: review v0.2 (due to Dinis 05:00 UTC) when the maker (gen 2, session_015gaHddRwLkchJqti4gdF29) pushes it; then each hourly version to 08:00 UTC.
