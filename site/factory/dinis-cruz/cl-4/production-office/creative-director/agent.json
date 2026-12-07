@@ -8,6 +8,6 @@
   "key": {"fingerprint": "sha256:0c7561af1af96da5", "signing_fingerprint": "sha256:4471129cde4f80d0", "file": "site/keys/cl-4.production-office.creative-director.json"},
   "work_repository": "SovereignWebsite/AgileCell__Studio__Production-Office dev, productions/black-hat/creative-direction/ and seats/creative-director/",
   "state": "active",
-  "waiting_on": {"what": "v0.2 of the clips and deck to review", "who": "maker cl-4.workshop.blackhat gen 2 (session_015gaHddRwLkchJqti4gdF29)", "since": "2026-12-07T04:30Z"},
-  "updated": "2026-12-07T04:10Z"
+  "waiting_on": {"what": "v0.2 of the clips and deck to review", "who": "maker cl-4.workshop.blackhat gen 2 (session_015gaHddRwLkchJqti4gdF29)", "since": "2026-12-07T04:09Z"},
+  "updated": "2026-12-07T04:12Z"
 }
